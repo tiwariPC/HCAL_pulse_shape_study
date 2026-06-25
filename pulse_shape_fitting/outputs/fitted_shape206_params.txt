@@ -1,0 +1,15 @@
+# Fitted shape 206 parameters — 3-component LogNormal
+# Target: mean(digitizer(shape_206_new)) = shape_207
+# Method: fit 3-component build_shape() to shape_207 - digitizer_distortion
+
+# C++ for HcalPulseShapes.cc analyticPulseShapeSiPMHE():
+  double A1(5.204 / 6.94419), sigma1_shape(0.5623), theta1_loc(-0.4090), m1_scale(4.4202);
+  double A2(1.853 / 6.94419), sigma2_shape(0.8145), theta2_loc(7.025), m2_scale(12.2901);
+  double A3(1.003 / 6.94419), sigma3_shape(0.7978), theta3_loc(-1.9979), m3_scale(1.5015);
+  return onePulse(t, A1, sigma1_shape, theta1_loc, m1_scale)
+       + onePulse(t, A2, sigma2_shape, theta2_loc, m2_scale)
+       + onePulse(t, A3, sigma3_shape, theta3_loc, m3_scale);
+
+sigma1=0.562343  theta1=-0.408973  m1=4.420233  A1_num=5.204
+sigma2=0.814451  theta2=7.025000  m2=12.290131  A2_num=1.852872
+sigma3=0.797814  theta3=-1.997938  m3=1.501522  A3_num=1.002891
